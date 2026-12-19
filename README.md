@@ -1,14 +1,14 @@
 # ECHO PROTOCOL — Prototype
 
-Modern first-person tactical shooter concept prototype.
+Modern first-person tactical shooter concept.
 
-**Visual direction**: Photorealistic environments + stylized anime-inspired operators (hybrid shading, clean silhouettes for competitive readability).
+**Visual direction**: Photorealistic environments + stylized anime-inspired operators.
 
-## Play the prototype
+## Play
 
-Open `index.html` in a desktop browser (pointer lock required).
+Open `index.html` in a desktop browser.
 
-**Controls**
+**Controls (v0.2)**
 - Click to start
 - WASD — move
 - Shift — sprint
@@ -16,23 +16,28 @@ Open `index.html` in a desktop browser (pointer lock required).
 - Mouse — look
 - Left click — shoot
 - R — reload
+- **Q** — Dash (forward impulse, 4s cooldown)
+- **E** — Scanner (highlights enemies 2.2s, 8s cooldown)
 
-## Current scope (v0.1)
+## Current features
 
-- Sector Urbano Costero (ruins, containers, wet ground, distant mountains)
-- Movement + gunplay validation
-- Simple enemy AI
-- Minimal competitive HUD
+- Improved coastal urban sector (more buildings, containers, wet surfaces, mountains)
+- Operator abilities with cooldowns and HUD feedback
+- Competitive readability focus
+- Multiplayer structure comments and event hooks prepared
 
-## Design notes
+## Branches
 
-This is the first sector prototype recommended before scaling to full open world + multiplayer.
+- `main` — Core prototype + abilities
+- `domination-mode` — Basic capture points mode (coming)
 
-Key priorities:
-- Competitive readability (short translucent effects)
-- Server-authoritative design (future)
-- Role-based operators with cooldown abilities that never break gunplay
+## Next steps
+
+- Full operator roster abilities
+- Domination / CTF modes
+- Actual multiplayer netcode
+- Higher fidelity assets
 
 ---
 
-Built as a concept validation demo.
+Concept validation build for ECHO PROTOCOL.
